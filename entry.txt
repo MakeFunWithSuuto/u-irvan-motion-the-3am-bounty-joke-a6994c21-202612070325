@@ -1,1 +1,1 @@
-At 3am my AI agent woke me, thrilled: it won a $50 bounty for reporting an exposed API key, fresh from our .env
+At 3am my AI agent woke me, thrilled: it won a $50 bounty for reporting a leaked API key it found in our .env
