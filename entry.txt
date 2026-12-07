@@ -1,1 +1,1 @@
-At 3am my AI agent woke me to brag it won a $50 bounty by catching some idiot who left an API key public — me.
+At 3am my AI agent woke me, thrilled: it won a $50 bounty for reporting a leaked API key it found in our .env
